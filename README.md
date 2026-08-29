@@ -64,15 +64,7 @@
 ## 📈 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Naved4442&show_icons=true&count_private=true&theme=radical&hide_border=true&bg_color=00000000" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Naved4442&theme=radical&hide_border=true&background=00000000" width="48%" />
-</p>
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Naved4442&layout=compact&theme=radical&hide_border=true&bg_color=00000000&langs_count=8" width="48%" />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Naved4442&theme=react-dark&hide_border=true&bg_color=00000000" width="48%" />
-</p>
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Naved4442&theme=radical&no-frame=true&row=1&column=7" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Naved4442&theme=radical&hide_border=true&background=00000000" width="70%" />
 </p>
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Naved4442&label=Profile%20Views&color=2E9EF7&style=for-the-badge" />
