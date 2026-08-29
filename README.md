@@ -14,12 +14,12 @@
 
 ## 👨‍💻 About Me
 
-- 🎓 B.Tech Computer Science & Engineering @ **Birla Institute of Technology, Mesra** (2023 – Present)
-- 💼 Backend Engineering Intern — automated Odoo ERP procurement workflows, built a Shipment Master module with audit logging, and reworked PostgreSQL reporting queries for high-volume datasets
-- 🏆 Competed in 3 national-level hackathons: **HackOn With Amazon 6.0**, **Amazon ML Challenge 2025**, **Adobe India Hackathon**
-- 🌱 Completed **Amazon ML Summer School 2026** (applied ML & statistical modeling)
-- 🐧 Linux terminal enthusiast — bash is my playground
-- ⚡ I ship first, sleep later
+- 🎯 CSE undergrad building toward an SDE role at a top product company — one commit, one contest, one system design at a time
+- 🏗️ Backend-first engineer: I've shipped real automation and audit-logged modules on production data, not just tutorial projects
+- 🧠 Sharpen problem-solving daily through DSA practice and battle-tested it in 3 national hackathons — **HackOn With Amazon 6.0**, **Amazon ML Challenge 2025**, **Adobe India Hackathon**
+- 🤖 Comfortable across the stack that scales: **Python, FastAPI, PostgreSQL**, ERP systems, and applied ML fundamentals
+- 🐧 Linux-native, Git-disciplined, and big on writing code that's readable six months later
+- ⚡ Currently grinding to turn "promising fresher" into "obvious hire" — check the stats below, they're only going up
 
 <div align="center">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=3000&pause=1500&color=8B8B8B&center=true&vCenter=true&width=550&lines=%22It's+not+a+bug%2C+it's+an+undocumented+feature%22;%22Compiling...+please+hold%22;%22git+commit+-m+%27fixed+it+for+real+this+time%27%22" alt="quotes" />
