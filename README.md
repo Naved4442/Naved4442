@@ -14,7 +14,7 @@
 
 ## 👨‍💻 About Me
 
-Final-year CSE undergrad building backend and applied-AI systems with **Python, FastAPI, PostgreSQL, TypeScript, and Odoo**. I like real workflows, readable code, tests, and systems that can be explained clearly.
+Final-year CSE undergrad building backend and applied-AI systems with **Python, FastAPI, PostgreSQL, TypeScript, and Odoo**. I am **Contributing to OpenWISP** and preparing for Google Summer of Code through real workflows, readable code, tests, and systems that can be explained clearly.
 
 - 🏗️ Backend-first: APIs, ERP workflows, automation, and audit-logged modules
 - 🤖 Applied AI: RAG, embeddings, LLM-powered developer tools, and ML pipelines
