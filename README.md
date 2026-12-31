@@ -64,6 +64,12 @@ I report reproducible bugs, fix them with tests, and audit edge cases before ope
 </tr>
 </table>
 
+## 👾 Contribution Graph
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/Naved4442/Naved4442/output/pacman-contribution-graph.svg" width="100%" alt="Pac-Man contribution graph"/>
+</div>
+
 ## 📊 GitHub Stats
 
 <div align="center">
