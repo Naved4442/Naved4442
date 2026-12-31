@@ -1,48 +1,58 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Naved%20Khurshid&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Backend%20%2B%20Applied%20AI%20Engineer&descAlignY=58&descSize=20" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:0e2a3a&height=220&section=header&text=Naved%20Khurshid&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Backend%20%2B%20Applied%20AI%20Engineer&descAlignY=58&descSize=20" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=760&lines=Python+%2B+FastAPI+Backend+Developer;Applied+AI+%26+RAG+Builder;OWASP+%26+Sugar+Labs+Contributor;Building+toward+AI+Forward+Deployed+Engineer" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=760&lines=Python+%2B+FastAPI+Backend;OWASP+%26+Sugar+Labs+Contributor;Building+toward+AI+Forward+Deployed+Engineer" alt="Typing SVG" />
 
 <p>
-  <a href="mailto:navedkhurshid@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
-  <a href="https://github.com/Naved4442"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+  <a href="mailto:navedkhurshid@gmail.com"><img src="https://img.shields.io/badge/Gmail-0d1117?style=for-the-badge&logo=gmail&logoColor=38bdf8" alt="Gmail"></a>
+  <a href="https://github.com/Naved4442"><img src="https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=38bdf8" alt="GitHub"></a>
   <img src="https://komarev.com/ghpvc/?username=Naved4442&label=Profile%20views&color=38bdf8&style=for-the-badge" alt="Profile views">
+  <img src="https://img.shields.io/github/followers/Naved4442?label=Followers&style=for-the-badge&color=38bdf8&labelColor=0d1117" alt="Followers">
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:38bdf8,100:2c5364&height=3" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:38bdf8,100:a78bfa&height=3" width="100%"/>
 </div>
 
 ## 👨‍💻 About Me
 
-Final-year CSE undergrad building **backend and applied-AI systems** with Python, FastAPI, PostgreSQL, TypeScript, and Odoo. I like real workflows, readable code, tests, and systems that can be explained clearly.
+```yaml
+name: Naved Khurshid
+role: Final-year CSE | Backend + Applied AI
+focus: APIs, RAG systems, ERP workflows, developer tools
+stack: [Python, FastAPI, PostgreSQL, TypeScript, Odoo, Docker]
+now: Contributing to OWASP & Sugar Labs · Preparing for GSoC
+goal: AI Forward Deployed Engineer
+```
 
-- 🏗️ **Backend-first** — APIs, ERP workflows, automation, audit-logged modules
-- 🤖 **Applied AI** — RAG, embeddings, LLM developer tools, ML pipelines
-- 🌍 **Open source** — contributing to **OWASP** and **Sugar Labs**, preparing for Google Summer of Code
-- 🧠 **Levelling up** — DSA, system design, TypeScript, backend engineering
-- 🐧 **Linux-native** — Git-based collaboration, Docker, CI
+I build backend and applied-AI systems with real workflows, readable code, and tests — and I contribute to open source by reporting reproducible bugs, fixing them, and auditing edge cases before opening PRs.
 
 ## 🛠️ Skills
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,ts,js,postgres,fastapi,docker,git,linux,react,nextjs,tailwind,redis&perline=12" alt="Skills" />
+<img src="https://skillicons.dev/icons?i=python,ts,js,postgres&theme=dark" alt="Languages" />
+<img src="https://skillicons.dev/icons?i=fastapi,docker,git,linux&theme=dark" alt="Backend" />
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,redis&theme=dark" alt="Frontend" />
 
 <br/><br/>
 
-![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![Odoo](https://img.shields.io/badge/Odoo-714B67?style=for-the-badge&logo=odoo&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Odoo](https://img.shields.io/badge/Odoo-0d1117?style=for-the-badge&logo=odoo&logoColor=a78bfa)
+![Airflow](https://img.shields.io/badge/Airflow-0d1117?style=for-the-badge&logo=apacheairflow&logoColor=a78bfa)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-0d1117?style=for-the-badge&logo=scikitlearn&logoColor=a78bfa)
+![SQL](https://img.shields.io/badge/SQL-0d1117?style=for-the-badge&logo=postgresql&logoColor=a78bfa)
 
 </div>
+
+## 🤝 Open Source Contributions
+
+Merged pull requests in external projects:
+
+| Organisation | Contribution | PR |
+|---|---|---|
+| OWASP DockSec | Fixed sensitive port ranges bypassing the compose all-interfaces rule | [#618](https://github.com/OWASP/DockSec/pull/618) |
+| OWASP DockSec | Fixed exploit-chain detection missing sensitive port ranges | [#627](https://github.com/OWASP/DockSec/pull/627) |
+| OWASP DockSec | Fixed plaintext-secret detection missing PASSWD/APIKEY/ACCESS_KEY keys | [#654](https://github.com/OWASP/DockSec/pull/654) |
 
 ## 🚀 Featured Projects
 
@@ -55,25 +65,17 @@ Final-year CSE undergrad building **backend and applied-AI systems** with Python
 | **[SWAYAM Ace](https://github.com/Naved4442/swayam-ace)** | MOOC exam practice platform | TypeScript |
 | **[Segmentation Project](https://github.com/Naved4442/Segmentation_Project)** | Image segmentation + Grad-CAM explainability | Python, ML |
 
-## 🤝 Open Source Contributions
-
-Merged pull requests in external projects:
-
-| Organisation | Contribution | PR |
-|---|---|---|
-| OWASP DockSec | Fixed sensitive port ranges bypassing the compose all-interfaces rule | [#618](https://github.com/OWASP/DockSec/pull/618) |
-| OWASP DockSec | Fixed exploit-chain detection missing sensitive port ranges | [#627](https://github.com/OWASP/DockSec/pull/627) |
-| OWASP DockSec | Fixed plaintext-secret detection missing PASSWD/APIKEY/ACCESS_KEY keys | [#654](https://github.com/OWASP/DockSec/pull/654) |
-
-Currently contributing to **OWASP** and **Sugar Labs Music Blocks**. I report reproducible bugs, fix them with tests, and audit edge cases before opening PRs.
-
-## 🏆 GitHub Achievements
+## 🏆 Achievements
 
 <div align="center">
 
-![Pull Shark](https://img.shields.io/badge/Pull%20Shark-merged%20PRs-38bdf8?style=for-the-badge&logo=github&logoColor=white)
-![YOLO](https://img.shields.io/badge/YOLO-earned-38bdf8?style=for-the-badge&logo=github&logoColor=white)
-![Pro](https://img.shields.io/badge/GitHub%20Pro-member-38bdf8?style=for-the-badge&logo=github&logoColor=white)
+![Pull Shark](https://img.shields.io/badge/Pull%20Shark-earned-0d1117?style=for-the-badge&logo=github&logoColor=38bdf8)
+![YOLO](https://img.shields.io/badge/YOLO-earned-0d1117?style=for-the-badge&logo=github&logoColor=38bdf8)
+![GitHub Pro](https://img.shields.io/badge/GitHub%20Pro-member-0d1117?style=for-the-badge&logo=github&logoColor=a78bfa)
+
+<br/><br/>
+
+<img src="https://github-trophies.vercel.app/?username=Naved4442&theme=tokyonight&no-frame=true&no-bg=true&column=6&margin-w=8" alt="GitHub trophies"/>
 
 </div>
 
@@ -81,25 +83,21 @@ Currently contributing to **OWASP** and **Sugar Labs Music Blocks**. I report re
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Naved4442&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Naved4442&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages"/>
+<img height="170" src="https://github-stats-extended.vercel.app/api?username=Naved4442&show_icons=true&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=e6edf3&icon_color=a78bfa&include_all_commits=true&count_private=true" alt="GitHub stats"/>
+<img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Naved4442&layout=compact&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=e6edf3&langs_count=8" alt="Top languages"/>
 
 <br/>
 
-<img src="https://streak-stats.demolab.com/?user=Naved4442&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Naved4442&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution activity"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Naved4442&theme=github_dark" width="100%" alt="Profile details"/>
 
 </div>
 
 ## 🎯 Currently
 
-- Contributing to open source in Python backend, security tooling, and developer tools
-- Preparing for **Google Summer of Code** through small, tested, reviewed pull requests
+- Contributing to **OWASP** and **Sugar Labs Music Blocks**
+- Preparing for **Google Summer of Code** through small, tested, reviewed PRs
 - Strengthening TypeScript, backend engineering, DSA, and system design
-- Building toward **AI Forward Deployed Engineer** and applied-AI roles
+- Building toward **AI Forward Deployed Engineer** roles
 
 ## 🏅 Certifications & Programs
 
@@ -109,19 +107,12 @@ Currently contributing to **OWASP** and **Sugar Labs Music Blocks**. I report re
 | Claude with the Anthropic API | Anthropic Academy | Jun 2026 |
 | Amazon ML Summer School 2026 | Amazon | 2026 |
 
-Hackathons and challenges include **HackOn With Amazon 6.0**, **Amazon ML Challenge 2025**, and **Adobe India Hackathon**.
-
-## 📬 Connect With Me
+Hackathons include **HackOn With Amazon 6.0**, **Amazon ML Challenge 2025**, and **Adobe India Hackathon**.
 
 <div align="center">
 
-<a href="mailto:navedkhurshid@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
-<a href="https://github.com/Naved4442"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-
-<br/><br/>
-
 <i>Build small, test honestly, explain clearly.</i>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e2a3a,50:161b22,100:0d1117&height=110&section=footer" width="100%"/>
 
 </div>
