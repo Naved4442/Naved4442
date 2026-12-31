@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="280" viewBox="0 0 1000 280">
+<rect width="1000" height="280" rx="18" fill="#0a0f1e" stroke="#1e2a4a"/>
+<g font-family="monospace">
+<text x="48" y="58" font-size="24" fill="#38bdf8">now building</text>
+<text x="48" y="98" font-size="20" fill="#e6edf3">DeployDesk — AI operations copilot</text>
+<text x="48" y="130" font-size="17" fill="#8b9bb4">inbox + docs → tasks, drafts, human-approved actions</text>
+<text x="48" y="188" font-size="24" fill="#a78bfa">open source</text>
+<text x="48" y="228" font-size="17" fill="#8b9bb4">report real bugs · fix with tests · audit edge cases</text>
+<text x="560" y="58" font-size="24" fill="#2ee6a8">focus</text>
+<g font-size="18" fill="#e6edf3">
+<text x="560" y="98">▸ LLM agents &amp; evals</text>
+<text x="560" y="132">▸ RAG with citations</text>
+<text x="560" y="166">▸ workflow automation</text>
+<text x="560" y="200">▸ shipping to real users</text>
+</g>
+<path d="M560 238 Q620 208 680 238 T800 238 T920 238" fill="none" stroke="#ff5f9e" stroke-width="4"/>
+</g></svg>
