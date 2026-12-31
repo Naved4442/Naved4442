@@ -78,10 +78,20 @@ I report reproducible bugs, fix them with tests, and audit edge cases before ope
 <td width="50%"><a href="https://github.com/Naved4442/auto-ml-pipeline"><img src="./assets/project-automl.svg" width="100%"/></a><br/><b><a href="https://github.com/Naved4442/auto-ml-pipeline">Auto ML Pipeline</a></b><br/>Automated ML pipeline with orchestration and storage.<br/><code>Airflow · PostgreSQL · scikit-learn</code></td>
 </tr>
 <tr>
-<td width="50%"><a href="https://github.com/Naved4442/Segmentation_Project"><img src="./assets/project-segmentation.svg" width="100%"/></a><br/><b><a href="https://github.com/Naved4442/Segmentation_Project">Segmentation Project</a></b> · A+<br/>B.Tech minor project: image segmentation with evaluated results, graded A+.<br/><code>Python · Computer Vision · ML</code></td>
+<td width="50%"><a href="https://github.com/Naved4442/Segmentation_Project"><img src="./assets/project-segmentation.svg" width="100%"/></a><br/><b><a href="https://github.com/Naved4442/Segmentation_Project">Segmentation Project</a></b><br/>B.Tech minor project: image segmentation with evaluated results.<br/><code>Python · Computer Vision · ML</code></td>
 <td width="50%"><a href="https://github.com/Naved4442/odoo-multi-keyword-product-search"><img src="./assets/project-automl.svg" width="100%"/></a><br/><b><a href="https://github.com/Naved4442/odoo-multi-keyword-product-search">Odoo Multi-Keyword Search</a></b><br/>Odoo 18 addon improving product search across multiple keywords.<br/><code>Odoo 18 · Python · PostgreSQL</code></td>
 </tr>
 </table>
+
+## 🏆 Achievements
+
+<div align="center">
+
+![Pull Shark](https://img.shields.io/badge/Pull%20Shark-0d1117?style=for-the-badge&logo=github&logoColor=38bdf8)
+![YOLO](https://img.shields.io/badge/YOLO-0d1117?style=for-the-badge&logo=github&logoColor=38bdf8)
+![PRO](https://img.shields.io/badge/GitHub%20PRO-0d1117?style=for-the-badge&logo=github&logoColor=38bdf8)
+
+</div>
 
 ## 👾 Contribution Graph
 
