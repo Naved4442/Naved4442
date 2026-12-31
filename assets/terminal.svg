@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360">
+<rect width="1000" height="360" rx="18" fill="#0a0f1e" stroke="#1e2a4a"/>
+<circle cx="36" cy="34" r="8" fill="#ff5f9e"/><circle cx="64" cy="34" r="8" fill="#ffd166"/><circle cx="92" cy="34" r="8" fill="#2ee6a8"/>
+<text x="48" y="92" font-family="monospace" font-size="21" fill="#2ee6a8">~ $ <tspan fill="#e6edf3">whoami</tspan></text>
+<text x="48" y="126" font-family="monospace" font-size="21" fill="#ffd166">Naved Khurshid — AI &amp; automation builder</text>
+<text x="48" y="164" font-family="monospace" font-size="21" fill="#2ee6a8">~ $ <tspan fill="#e6edf3">cat about.yml</tspan></text>
+<g font-family="monospace" font-size="19">
+<text x="48" y="200" fill="#a78bfa">building:</text><text x="230" y="200" fill="#e6edf3">AI systems for real workflows</text>
+<text x="48" y="232" fill="#a78bfa">into:</text><text x="230" y="232" fill="#e6edf3">agents, RAG, automation, open source</text>
+<text x="48" y="264" fill="#a78bfa">contributing:</text><text x="230" y="264" fill="#e6edf3">OWASP · Sugar Labs · more orgs</text>
+<text x="48" y="296" fill="#a78bfa">ask me about:</text><text x="230" y="296" fill="#e6edf3">LLM apps, evals, workflow automation</text>
+</g>
+<text x="48" y="334" font-family="monospace" font-size="21" fill="#2ee6a8">~ $ <tspan fill="#ffd166">▊</tspan></text>
+<rect x="720" y="84" width="232" height="232" rx="14" fill="#120a2e" stroke="#2a1e5c"/>
+<path d="M730 150 Q760 105 790 150 T850 150 T910 150 T950 150" fill="none" stroke="#2ee6d6" stroke-width="4"/>
+<path d="M730 250 h30 v-34 h30 v34 h30 v-34 h30 v34 h30 v-34 h30 v34 h32" fill="none" stroke="#ff5f9e" stroke-width="4"/>
+<text x="736" y="300" font-family="monospace" font-size="15" fill="#2ee6d6">CH1 ai</text>
+<text x="856" y="300" font-family="monospace" font-size="15" fill="#ff5f9e">CH2 automation</text>
+</svg>
