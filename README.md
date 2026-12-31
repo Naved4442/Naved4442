@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=190&section=header&text=Naved%20Khurshid&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Backend%20%2B%20Applied%20AI%20%7C%20Python%20%2B%20FastAPI%20%2B%20TypeScript&descAlignY=58&descSize=17" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2E9EF7&center=true&vCenter=true&width=700&lines=Python+%2B+FastAPI+Backend+Developer;Applied+AI+%26+RAG+Builder;Odoo+ERP+%26+PostgreSQL;Open+Source+Contributor+in+Progress" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2E9EF7&center=true&vCenter=true&width=700&lines=Python+%2B+FastAPI+Backend+Developer;Applied+AI+%26+RAG+Builder;Odoo+ERP+%26+PostgreSQL;OWASP+%26+Sugar+Labs+Contributor" alt="Typing SVG" />
 
 <p>
   <a href="mailto:navedkhurshid@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
@@ -30,6 +30,18 @@ Final-year CSE undergrad building backend and applied-AI systems with **Python, 
 - **[Auto ML Pipeline](https://github.com/Naved4442/auto-ml-pipeline)** — Automated ML pipeline using Apache Airflow, PostgreSQL, and scikit-learn.
 - **[SWAYAM Ace](https://github.com/Naved4442/swayam-ace)** — TypeScript platform for SWAYAM MOOC exam practice and revision.
 - **[Segmentation Project](https://github.com/Naved4442/Segmentation_Project)** — Image segmentation project with model evaluation, Grad-CAM explainability, and urban-planning diagnostic reports.
+
+## 🤝 Open Source Contributions
+
+Merged pull requests in external projects:
+
+| Organisation | Contribution | PR |
+|---|---|---|
+| OWASP DockSec | Fixed sensitive port ranges bypassing the compose all-interfaces rule | [#618](https://github.com/OWASP/DockSec/pull/618) |
+| OWASP DockSec | Fixed exploit-chain detection missing sensitive port ranges | [#627](https://github.com/OWASP/DockSec/pull/627) |
+| OWASP DockSec | Fixed plaintext-secret detection missing PASSWD/APIKEY/ACCESS_KEY keys | [#654](https://github.com/OWASP/DockSec/pull/654) |
+
+Currently contributing to **OWASP** and **Sugar Labs Music Blocks**. I report reproducible bugs, fix them with tests, and audit edge cases before opening PRs.
 
 ## 🎯 Currently
 
