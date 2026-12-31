@@ -74,19 +74,6 @@ I report reproducible bugs, fix them with tests, and audit edge cases before ope
 </picture>
 </div>
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="170" src="https://github-stats-extended.vercel.app/api?username=Naved4442&show_icons=true&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=e6edf3&icon_color=a78bfa&include_all_commits=true&count_private=true" alt="GitHub stats"/>
-<img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Naved4442&layout=compact&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=e6edf3&langs_count=8" alt="Top languages"/>
-
-<br/>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Naved4442&theme=github_dark" width="100%" alt="Profile details"/>
-
-</div>
-
 <div align="center">
 
 <i>Build small, test honestly, explain clearly.</i>
