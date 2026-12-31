@@ -36,13 +36,12 @@
 
 ## 🏢 ERP — Odoo
 
-Backend Engineering Intern at **AxisPoints**, building Odoo customisations for real sales, purchase, inventory and accounting workflows — Python, Odoo ORM, XML views, QWeb, PostgreSQL.
+Building Odoo customisations for real sales, purchase, inventory and accounting workflows — Python, Odoo ORM, XML views, QWeb, PostgreSQL.
 
 <table>
 <tr><td><b>Custom modules</b></td><td>Salesperson master · driver management · product history popup · credit note reason · duplicate purchase invoice detection · purchase price visibility · multi-keyword product search · discount management · approval rules</td></tr>
 <tr><td><b>Integrations & AI</b></td><td>AI-assisted lead generation POC · Google Drive backup module</td></tr>
 <tr><td><b>Migration</b></td><td>Odoo 18 → 20: audited 15 custom modules, 13 loaded, compatibility fixes and workflow validation</td></tr>
-<tr><td><b>Deep fix</b></td><td><code>product_uom_fields</code> — restored purchase UoM, same-category validation, form visibility, checksum-verified testing with rollback</td></tr>
 </table>
 
 ![Odoo](https://img.shields.io/badge/Odoo-0d1117?style=for-the-badge&logo=odoo&logoColor=a78bfa)
@@ -77,6 +76,10 @@ I report reproducible bugs, fix them with tests, and audit edge cases before ope
 <tr>
 <td width="50%"><a href="https://github.com/Naved4442/documind"><img src="./assets/project-documind.svg" width="100%"/></a><br/><b><a href="https://github.com/Naved4442/documind">DocuMind</a></b><br/>RAG document Q&amp;A with source citations and tests.<br/><code>FastAPI · Gemini · pgvector · Docker</code></td>
 <td width="50%"><a href="https://github.com/Naved4442/auto-ml-pipeline"><img src="./assets/project-automl.svg" width="100%"/></a><br/><b><a href="https://github.com/Naved4442/auto-ml-pipeline">Auto ML Pipeline</a></b><br/>Automated ML pipeline with orchestration and storage.<br/><code>Airflow · PostgreSQL · scikit-learn</code></td>
+</tr>
+<tr>
+<td width="50%"><a href="https://github.com/Naved4442/Segmentation_Project"><img src="./assets/project-segmentation.svg" width="100%"/></a><br/><b><a href="https://github.com/Naved4442/Segmentation_Project">Segmentation Project</a></b> · A+<br/>B.Tech minor project: image segmentation with evaluated results, graded A+.<br/><code>Python · Computer Vision · ML</code></td>
+<td width="50%"><a href="https://github.com/Naved4442/odoo-multi-keyword-product-search"><img src="./assets/project-automl.svg" width="100%"/></a><br/><b><a href="https://github.com/Naved4442/odoo-multi-keyword-product-search">Odoo Multi-Keyword Search</a></b><br/>Odoo 18 addon improving product search across multiple keywords.<br/><code>Odoo 18 · Python · PostgreSQL</code></td>
 </tr>
 </table>
 
