@@ -34,6 +34,22 @@
 
 </div>
 
+## 🏢 ERP — Odoo
+
+Backend Engineering Intern at **AxisPoints**, building Odoo customisations for real sales, purchase, inventory and accounting workflows — Python, Odoo ORM, XML views, QWeb, PostgreSQL.
+
+<table>
+<tr><td><b>Custom modules</b></td><td>Salesperson master · driver management · product history popup · credit note reason · duplicate purchase invoice detection · purchase price visibility · multi-keyword product search · discount management · approval rules</td></tr>
+<tr><td><b>Integrations & AI</b></td><td>AI-assisted lead generation POC · Google Drive backup module</td></tr>
+<tr><td><b>Migration</b></td><td>Odoo 18 → 20: audited 15 custom modules, 13 loaded, compatibility fixes and workflow validation</td></tr>
+<tr><td><b>Deep fix</b></td><td><code>product_uom_fields</code> — restored purchase UoM, same-category validation, form visibility, checksum-verified testing with rollback</td></tr>
+</table>
+
+![Odoo](https://img.shields.io/badge/Odoo-0d1117?style=for-the-badge&logo=odoo&logoColor=a78bfa)
+![ERP Workflows](https://img.shields.io/badge/ERP%20Workflows-0d1117?style=for-the-badge&logoColor=a78bfa)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d1117?style=for-the-badge&logo=postgresql&logoColor=a78bfa)
+![QWeb](https://img.shields.io/badge/QWeb-0d1117?style=for-the-badge&logoColor=a78bfa)
+
 ## 🤝 Open Source Contributions
 
 <table>
