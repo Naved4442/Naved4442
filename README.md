@@ -74,6 +74,12 @@ I report reproducible bugs, fix them with tests, and audit edge cases before ope
 </picture>
 </div>
 
+## 🎯 Now
+
+<div align="center">
+<img src="./assets/focus.svg" width="100%" alt="Now building, open source, focus"/>
+</div>
+
 <div align="center">
 
 <i>Build small, test honestly, explain clearly.</i>
