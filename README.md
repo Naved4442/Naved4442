@@ -67,7 +67,11 @@ I report reproducible bugs, fix them with tests, and audit edge cases before ope
 ## 👾 Contribution Graph
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/Naved4442/Naved4442/output/pacman-contribution-graph.svg" width="100%" alt="Pac-Man contribution graph"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Naved4442/Naved4442/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Naved4442/Naved4442/output/pacman-contribution-graph.svg">
+  <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/Naved4442/Naved4442/output/pacman-contribution-graph-dark.svg" width="100%">
+</picture>
 </div>
 
 ## 📊 GitHub Stats
