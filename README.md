@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:0e2a3a&height=220&section=header&text=Naved%20Khurshid&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Backend%20%2B%20Applied%20AI%20Engineer&descAlignY=58&descSize=20" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:0e2a3a&height=200&section=header&text=Naved%20Khurshid&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%20%2B%20Automation%20%C2%B7%20Systems%20for%20Real%20Workflows&descAlignY=58&descSize=19" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=760&lines=Python+%2B+FastAPI+Backend;OWASP+%26+Sugar+Labs+Contributor;Building+toward+AI+Forward+Deployed+Engineer" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=760&lines=AI+agents+%26+workflow+automation;RAG+systems+with+evals;Open+source+contributor" alt="Typing SVG" />
 
 <p>
   <a href="mailto:navedkhurshid@gmail.com"><img src="https://img.shields.io/badge/Gmail-0d1117?style=for-the-badge&logo=gmail&logoColor=38bdf8" alt="Gmail"></a>
@@ -11,73 +11,58 @@
   <img src="https://img.shields.io/github/followers/Naved4442?label=Followers&style=for-the-badge&color=38bdf8&labelColor=0d1117" alt="Followers">
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:38bdf8,100:a78bfa&height=3" width="100%"/>
+<img src="./assets/terminal.svg" width="100%" alt="Terminal about"/>
+
 </div>
-
-## 👨‍💻 About Me
-
-```yaml
-name: Naved Khurshid
-role: Final-year CSE | Backend + Applied AI
-focus: APIs, RAG systems, ERP workflows, developer tools
-stack: [Python, FastAPI, PostgreSQL, TypeScript, Odoo, Docker]
-now: Contributing to OWASP & Sugar Labs · Preparing for GSoC
-goal: AI Forward Deployed Engineer
-```
-
-I build backend and applied-AI systems with real workflows, readable code, and tests — and I contribute to open source by reporting reproducible bugs, fixing them, and auditing edge cases before opening PRs.
 
 ## 🛠️ Skills
 
 <div align="center">
 
 <img src="https://skillicons.dev/icons?i=python,ts,js,postgres&theme=dark" alt="Languages" />
-<img src="https://skillicons.dev/icons?i=fastapi,docker,git,linux&theme=dark" alt="Backend" />
+<img src="https://skillicons.dev/icons?i=fastapi,docker,git,linux&theme=dark" alt="Tools" />
 <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,redis&theme=dark" alt="Frontend" />
 
 <br/><br/>
 
+![LLM Apps](https://img.shields.io/badge/LLM%20Apps-0d1117?style=for-the-badge&logoColor=a78bfa)
+![RAG](https://img.shields.io/badge/RAG-0d1117?style=for-the-badge&logoColor=a78bfa)
+![Agents](https://img.shields.io/badge/Agents-0d1117?style=for-the-badge&logoColor=a78bfa)
+![Automation](https://img.shields.io/badge/Automation-0d1117?style=for-the-badge&logoColor=a78bfa)
+![Evals](https://img.shields.io/badge/Evals-0d1117?style=for-the-badge&logoColor=a78bfa)
 ![Odoo](https://img.shields.io/badge/Odoo-0d1117?style=for-the-badge&logo=odoo&logoColor=a78bfa)
-![Airflow](https://img.shields.io/badge/Airflow-0d1117?style=for-the-badge&logo=apacheairflow&logoColor=a78bfa)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-0d1117?style=for-the-badge&logo=scikitlearn&logoColor=a78bfa)
-![SQL](https://img.shields.io/badge/SQL-0d1117?style=for-the-badge&logo=postgresql&logoColor=a78bfa)
 
 </div>
 
 ## 🤝 Open Source Contributions
 
-Merged pull requests in external projects:
+<table>
+<tr><td><img src="https://github.com/OWASP.png?size=40" width="28"/></td><td><b>OWASP</b> / DockSec</td><td><a href="https://github.com/OWASP/DockSec/pull/654">#654</a> plaintext-secret keys</td><td><b>3 merged</b> ↗</td></tr>
+<tr><td><img src="https://github.com/OWASP.png?size=40" width="28"/></td><td><b>OWASP</b> / cve-lite-cli</td><td><a href="https://github.com/OWASP/cve-lite-cli/pull/2644">#2644</a> · <a href="https://github.com/OWASP/cve-lite-cli/pull/2648">#2648</a> approved</td><td>2 open ↗</td></tr>
+<tr><td><img src="https://github.com/OWASP.png?size=40" width="28"/></td><td><b>OWASP</b> / legacy2mcp</td><td><a href="https://github.com/OWASP/legacy2mcp/issues/621">#621</a> ClinicalTrials.gov guide, assigned</td><td>assigned ↗</td></tr>
+<tr><td><img src="https://github.com/sugarlabs.png?size=40" width="28"/></td><td><b>Sugar Labs</b> / musicblocks</td><td><a href="https://github.com/sugarlabs/musicblocks/pull/12163">#12163</a> keyboard access · <a href="https://github.com/sugarlabs/musicblocks/pull/12184">#12184</a> preview note</td><td>2 open ↗</td></tr>
+</table>
 
-| Organisation | Contribution | PR |
-|---|---|---|
-| OWASP DockSec | Fixed sensitive port ranges bypassing the compose all-interfaces rule | [#618](https://github.com/OWASP/DockSec/pull/618) |
-| OWASP DockSec | Fixed exploit-chain detection missing sensitive port ranges | [#627](https://github.com/OWASP/DockSec/pull/627) |
-| OWASP DockSec | Fixed plaintext-secret detection missing PASSWD/APIKEY/ACCESS_KEY keys | [#654](https://github.com/OWASP/DockSec/pull/654) |
+### Merged in detail
 
-## 🚀 Featured Projects
+- **[OWASP DockSec #618](https://github.com/OWASP/DockSec/pull/618)** — reported and fixed sensitive port ranges bypassing the compose all-interfaces rule, short + long syntax, loopback exempt.
+- **[OWASP DockSec #627](https://github.com/OWASP/DockSec/pull/627)** — reported and fixed exploit-chain detection missing sensitive port ranges.
+- **[OWASP DockSec #654](https://github.com/OWASP/DockSec/pull/654)** — reported and fixed plaintext-secret detection missing `PASSWD` / `APIKEY` / `ACCESS_KEY` keys.
 
-| Project | What it does | Stack |
-|---|---|---|
-| **[CodeLens AI](https://github.com/Naved4442/codelens-ai)** | AI code intelligence: AST visualisation, dependency mapping, risk scoring | Next.js, TypeScript, FastAPI |
-| **[DocuMind](https://github.com/Naved4442/documind)** | RAG document Q&A with source citations | FastAPI, Gemini, pgvector, Docker |
-| **[Odoo Multi-Keyword Search](https://github.com/Naved4442/odoo-multi-keyword-product-search)** | Order-independent inventory search addon | Odoo 18, PostgreSQL |
-| **[Auto ML Pipeline](https://github.com/Naved4442/auto-ml-pipeline)** | Automated ML pipeline | Airflow, PostgreSQL, scikit-learn |
-| **[SWAYAM Ace](https://github.com/Naved4442/swayam-ace)** | MOOC exam practice platform | TypeScript |
-| **[Segmentation Project](https://github.com/Naved4442/Segmentation_Project)** | Image segmentation + Grad-CAM explainability | Python, ML |
+I report reproducible bugs, fix them with tests, and audit edge cases before opening PRs. Expanding across more organisations.
 
-## 🏆 Achievements
+## 🚀 Projects
 
-<div align="center">
-
-![Pull Shark](https://img.shields.io/badge/Pull%20Shark-earned-0d1117?style=for-the-badge&logo=github&logoColor=38bdf8)
-![YOLO](https://img.shields.io/badge/YOLO-earned-0d1117?style=for-the-badge&logo=github&logoColor=38bdf8)
-![GitHub Pro](https://img.shields.io/badge/GitHub%20Pro-member-0d1117?style=for-the-badge&logo=github&logoColor=a78bfa)
-
-<br/><br/>
-
-<img src="https://github-trophies.vercel.app/?username=Naved4442&theme=tokyonight&no-frame=true&no-bg=true&column=6&margin-w=8" alt="GitHub trophies"/>
-
-</div>
+<table>
+<tr>
+<td width="50%"><img src="./assets/project-deploydesk.svg" width="100%"/><br/><b>DeployDesk</b> <i>(flagship, building)</i><br/>AI operations copilot: inbox + docs → tasks, drafts, approved actions, evals.<br/><code>Next.js · FastAPI · pgvector · Agents</code></td>
+<td width="50%"><a href="https://github.com/Naved4442/codelens-ai"><img src="./assets/project-codelens.svg" width="100%"/></a><br/><b><a href="https://github.com/Naved4442/codelens-ai">CodeLens AI</a></b><br/>Code intelligence: AST visualisation, dependency mapping, risk scoring.<br/><code>Next.js · TypeScript · FastAPI</code></td>
+</tr>
+<tr>
+<td width="50%"><a href="https://github.com/Naved4442/documind"><img src="./assets/project-documind.svg" width="100%"/></a><br/><b><a href="https://github.com/Naved4442/documind">DocuMind</a></b><br/>RAG document Q&amp;A with source citations and tests.<br/><code>FastAPI · Gemini · pgvector · Docker</code></td>
+<td width="50%"><a href="https://github.com/Naved4442/auto-ml-pipeline"><img src="./assets/project-automl.svg" width="100%"/></a><br/><b><a href="https://github.com/Naved4442/auto-ml-pipeline">Auto ML Pipeline</a></b><br/>Automated ML pipeline with orchestration and storage.<br/><code>Airflow · PostgreSQL · scikit-learn</code></td>
+</tr>
+</table>
 
 ## 📊 GitHub Stats
 
@@ -91,23 +76,6 @@ Merged pull requests in external projects:
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Naved4442&theme=github_dark" width="100%" alt="Profile details"/>
 
 </div>
-
-## 🎯 Currently
-
-- Contributing to **OWASP** and **Sugar Labs Music Blocks**
-- Preparing for **Google Summer of Code** through small, tested, reviewed PRs
-- Strengthening TypeScript, backend engineering, DSA, and system design
-- Building toward **AI Forward Deployed Engineer** roles
-
-## 🏅 Certifications & Programs
-
-| Certificate / Program | Issuer | Date |
-|---|---|---|
-| Python Essentials 2 | Cisco Networking Academy × OpenEDG Python Institute | Aug 2026 |
-| Claude with the Anthropic API | Anthropic Academy | Jun 2026 |
-| Amazon ML Summer School 2026 | Amazon | 2026 |
-
-Hackathons include **HackOn With Amazon 6.0**, **Amazon ML Challenge 2025**, and **Adobe India Hackathon**.
 
 <div align="center">
 
