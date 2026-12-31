@@ -93,6 +93,16 @@ I report reproducible bugs, fix them with tests, and audit edge cases before ope
 
 </div>
 
+### Programs, certifications & hackathons
+
+| Program / Certificate | Issuer | Date |
+|---|---|---|
+| Amazon ML Summer School 2026 | Amazon | 2026 |
+| Claude with the Anthropic API | Anthropic Academy | Jun 2026 |
+| Python Essentials 2 | Cisco Networking Academy × OpenEDG Python Institute | Aug 2026 |
+
+Hackathons and challenges: **HackOn With Amazon 6.0** · **Amazon ML Challenge 2025** · **Adobe India Hackathon**
+
 ## 👾 Contribution Graph
 
 <div align="center">
